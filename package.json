@@ -17,9 +17,9 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "node init && react-scripts start",
     "type": "module",
-    "build": "tsc",
+    "build": "node init && tsc",
     "test": "jest",
     "eject": "react-scripts eject",
     "lint": "eslint .",
